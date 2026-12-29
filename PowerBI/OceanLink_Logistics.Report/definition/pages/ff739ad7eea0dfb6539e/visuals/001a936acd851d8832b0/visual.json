@@ -1,0 +1,38 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "001a936acd851d8832b0",
+  "position": {
+    "x": 226,
+    "y": 76,
+    "z": 5000,
+    "height": 92,
+    "width": 198,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Carrier SLA Compliance %"
+                }
+              },
+              "queryRef": "_Measures.Carrier SLA Compliance %",
+              "nativeQueryRef": "Carrier SLA Compliance %"
+            }
+          ]
+        }
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,204 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 0,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 20,
+            "y": 20
+          },
+          "nodeIndex": "_Measures",
+          "nodeLineageTag": "4e99b02c-f581-53d5-b9c5-bbb969a08c5b",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 300,
+            "y": 20
+          },
+          "nodeIndex": "Calendar",
+          "nodeLineageTag": "8792ec89-67ca-5774-a03a-adb0779a6864",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 1
+        },
+        {
+          "location": {
+            "x": 600,
+            "y": 20
+          },
+          "nodeIndex": "Carrier",
+          "nodeLineageTag": "b6f5c139-8230-5760-a659-914412a0f61d",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 2
+        },
+        {
+          "location": {
+            "x": 900,
+            "y": 20
+          },
+          "nodeIndex": "Customer",
+          "nodeLineageTag": "fdc786e5-d0cd-52bc-9243-da29fdcada25",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 3
+        },
+        {
+          "location": {
+            "x": 20,
+            "y": 300
+          },
+          "nodeIndex": "Origin Port",
+          "nodeLineageTag": "cef93f26-1c29-549f-a2fc-bb8cf55ab83d",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 4
+        },
+        {
+          "location": {
+            "x": 320,
+            "y": 300
+          },
+          "nodeIndex": "Shipments",
+          "nodeLineageTag": "f0d2800b-40a9-5d04-bdb8-04f21b8ee22d",
+          "size": {
+            "height": 260,
+            "width": 234
+          },
+          "zIndex": 5
+        },
+        {
+          "location": {
+            "x": 700,
+            "y": 300
+          },
+          "nodeIndex": "Voyages",
+          "nodeLineageTag": "87f298e8-3d32-5b10-9cef-16dfeb0b4bd1",
+          "size": {
+            "height": 260,
+            "width": 234
+          },
+          "zIndex": 6
+        },
+        {
+          "location": {
+            "x": 1000,
+            "y": 300
+          },
+          "nodeIndex": "Destination Port",
+          "nodeLineageTag": "776dd270-1627-5a7c-96d5-e6cfeb619774",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 7
+        },
+        {
+          "location": {
+            "x": 20,
+            "y": 620
+          },
+          "nodeIndex": "Container",
+          "nodeLineageTag": "2ddac3a0-e533-5f3b-a04a-098f82e1ec35",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 8
+        },
+        {
+          "location": {
+            "x": 300,
+            "y": 620
+          },
+          "nodeIndex": "Cost",
+          "nodeLineageTag": "321ff23f-44d5-5a40-9a6b-14a381df149e",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 9
+        },
+        {
+          "location": {
+            "x": 560,
+            "y": 620
+          },
+          "nodeIndex": "Customs",
+          "nodeLineageTag": "829e7e56-0389-587b-89e4-864b2ec661f6",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 10
+        },
+        {
+          "location": {
+            "x": 820,
+            "y": 620
+          },
+          "nodeIndex": "Tracking",
+          "nodeLineageTag": "a5004d70-136f-57c2-a887-48e986c93417",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 11
+        },
+        {
+          "location": {
+            "x": 1080,
+            "y": 620
+          },
+          "nodeIndex": "Vessel",
+          "nodeLineageTag": "6440be34-82c4-5d5d-80bc-aa3757b20fc0",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 12
+        },
+        {
+          "location": {
+            "x": 1300,
+            "y": 20
+          },
+          "nodeIndex": "Warehouse",
+          "nodeLineageTag": "b33cc0b6-6e7d-5517-9613-5520808cfc05",
+          "size": {
+            "height": 180,
+            "width": 234
+          },
+          "zIndex": 13
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 80,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

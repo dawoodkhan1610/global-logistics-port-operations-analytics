@@ -1,0 +1,57 @@
+table Carrier
+	lineageTag: b6f5c139-8230-5760-a659-914412a0f61d
+
+	column Carrier_ID
+		dataType: string
+		lineageTag: a0b698f8-5876-5e2d-8852-8143b74fde37
+		summarizeBy: none
+		sourceColumn: Carrier_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Carrier_Name
+		dataType: string
+		lineageTag: 5042da19-a5c5-5a7d-85e1-a5428903b492
+		summarizeBy: none
+		sourceColumn: Carrier_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Carrier_Type
+		dataType: string
+		lineageTag: 3ab117da-32f8-5bf7-ad98-3e45fe8dfa6e
+		summarizeBy: none
+		sourceColumn: Carrier_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contact_Details
+		dataType: string
+		lineageTag: 6461a54e-f3ec-5b08-9c74-96edc1d439b3
+		summarizeBy: none
+		sourceColumn: Contact_Details
+
+		annotation SummarizationSetBy = Automatic
+
+	column Service_Status
+		dataType: string
+		lineageTag: 8a2e0de0-95ac-57fd-b7a1-ea6cf3289ee7
+		summarizeBy: none
+		sourceColumn: Service_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Carrier = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Carrier_Master.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"Carrier_ID", "Carrier_Name", "Carrier_Type", "Contact_Details", "Service_Status"}),
+				    Nulls = Table.TransformColumns(Kept, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"Carrier_ID", type text}, {"Carrier_Name", type text}, {"Carrier_Type", type text}, {"Contact_Details", type text}, {"Service_Status", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

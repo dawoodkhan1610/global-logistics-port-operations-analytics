@@ -1,0 +1,32 @@
+model Model
+	culture: en-IN
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-IN
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["DataFolder", "_Measures", "Shipments", "Cost", "Customs", "Tracking", "Voyages", "Carrier", "Customer", "Container", "Warehouse", "Vessel", "Origin Port", "Destination Port", "Calendar"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table _Measures
+ref table Shipments
+ref table Cost
+ref table Customs
+ref table Tracking
+ref table Voyages
+ref table Carrier
+ref table Customer
+ref table Container
+ref table Warehouse
+ref table Vessel
+ref table 'Origin Port'
+ref table 'Destination Port'
+ref table Calendar
+
+ref cultureInfo en-IN
+

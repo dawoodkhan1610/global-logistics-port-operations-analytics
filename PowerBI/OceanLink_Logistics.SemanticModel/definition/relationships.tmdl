@@ -1,0 +1,60 @@
+relationship c0e64772-8dfa-5af1-8e38-87a1c975ddeb
+	fromColumn: Shipments.Shipment_Date
+	toColumn: Calendar.Date
+
+relationship 5bdd71b4-ab6e-5439-8a61-edecd2337c91
+	fromColumn: Shipments.Carrier_ID
+	toColumn: Carrier.Carrier_ID
+
+relationship 5730f62c-e8d8-51be-a1bf-e5e0c7dc0efe
+	fromColumn: Shipments.Customer_ID
+	toColumn: Customer.Customer_ID
+
+relationship a19b51ef-39dc-5250-8336-69b1eebbf521
+	fromColumn: Shipments.Container_ID
+	toColumn: Container.Container_ID
+
+relationship e82659d2-463a-5ac7-8cb7-f07b5f2a71fd
+	fromColumn: Shipments.Origin_Port_ID
+	toColumn: 'Origin Port'.Port_ID
+
+relationship f225a58b-1185-5813-9c6d-a2a64148a666
+	fromColumn: Shipments.Destination_Port_ID
+	toColumn: 'Destination Port'.Port_ID
+
+relationship 5859be37-641b-5d95-9180-1cc6fd7b8d6f
+	fromColumn: Shipments.Vessel_ID
+	toColumn: Vessel.Vessel_ID
+
+relationship b8ca9c25-cd5d-5fa7-a8ff-7dd7a967bc49
+	fromColumn: Cost.Shipment_ID
+	toColumn: Shipments.Shipment_ID
+
+relationship 75e6e09f-ebdb-5568-bffb-a2a6f1e57561
+	fromColumn: Customs.Shipment_ID
+	toColumn: Shipments.Shipment_ID
+
+relationship 90c878c2-3452-50ea-963b-cbe9c279c02c
+	fromColumn: Tracking.Shipment_ID
+	toColumn: Shipments.Shipment_ID
+
+relationship 4a2d3ad6-5e82-5d0c-81f4-0be5adbd4c94
+	fromColumn: Voyages.Departure_Date
+	toColumn: Calendar.Date
+
+relationship c2474675-c45d-5df7-b343-2889e57fbb19
+	fromColumn: Voyages.Carrier_ID
+	toColumn: Carrier.Carrier_ID
+
+relationship e7e1c8cc-e8f7-558a-863f-02e7e90f7299
+	fromColumn: Voyages.Vessel_ID
+	toColumn: Vessel.Vessel_ID
+
+relationship 54dcc41d-e662-51ec-97d1-f04451649427
+	fromColumn: Voyages.Origin_Port_ID
+	toColumn: 'Origin Port'.Port_ID
+
+relationship 3d9519f5-2a7e-576a-b8b8-179493cd29d4
+	fromColumn: Voyages.Destination_Port_ID
+	toColumn: 'Destination Port'.Port_ID
+

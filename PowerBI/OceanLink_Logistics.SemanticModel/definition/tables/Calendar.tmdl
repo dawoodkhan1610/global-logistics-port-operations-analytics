@@ -1,0 +1,111 @@
+table Calendar
+	lineageTag: 8792ec89-67ca-5774-a03a-adb0779a6864
+	dataCategory: Time
+
+	column Date
+		dataType: dateTime
+		isKey
+		formatString: dd-mmm-yyyy
+		lineageTag: 4d6f302a-b2a1-5790-bdec-19a265afcc07
+		summarizeBy: none
+		sourceColumn: Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Year
+		dataType: int64
+		formatString: 0
+		lineageTag: 5d57ddc1-baf4-53a4-ae86-999eee76e33b
+		summarizeBy: none
+		sourceColumn: Year
+
+		annotation SummarizationSetBy = Automatic
+
+	column Quarter
+		dataType: string
+		lineageTag: bf1c0b50-d52e-56be-bf2e-68adb1965b6a
+		summarizeBy: none
+		sourceColumn: Quarter
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_No
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ace0e17-bdc6-59d6-ac48-fa7f0f09556b
+		summarizeBy: none
+		sourceColumn: Month_No
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month
+		dataType: string
+		lineageTag: b3e39b8d-1f5c-502d-9ac4-9efd7995aa52
+		summarizeBy: none
+		sourceColumn: Month
+		sortByColumn: Month_No
+
+		annotation SummarizationSetBy = Automatic
+
+	column Year_Month
+		dataType: string
+		lineageTag: b3d43c6b-3118-5501-95cc-0b0dd3e21fd5
+		summarizeBy: none
+		sourceColumn: Year_Month
+
+		annotation SummarizationSetBy = Automatic
+
+	column Month_Start
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 31cdbb45-97c4-5793-807e-6261836b0608
+		summarizeBy: none
+		sourceColumn: Month_Start
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Week_No
+		dataType: int64
+		formatString: 0
+		lineageTag: ee56a490-aa6b-5805-966a-b6da26a7c970
+		summarizeBy: none
+		sourceColumn: Week_No
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekday
+		dataType: string
+		lineageTag: 61f526b6-2faf-5c42-8cbb-2f51f513f20e
+		summarizeBy: none
+		sourceColumn: Weekday
+		sortByColumn: Weekday_No
+
+		annotation SummarizationSetBy = Automatic
+
+	column Weekday_No
+		dataType: int64
+		formatString: 0
+		lineageTag: d757e5d4-aa86-5c5d-99ff-bcc1767abe2f
+		summarizeBy: none
+		sourceColumn: Weekday_No
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Calendar = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Dim_Date.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"Date", "Year", "Quarter", "Month_No", "Month", "Year_Month", "Month_Start", "Week_No", "Weekday", "Weekday_No"}),
+				    Nulls = Table.TransformColumns(Kept, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"Date", type date}, {"Year", Int64.Type}, {"Quarter", type text}, {"Month_No", Int64.Type}, {"Month", type text}, {"Year_Month", type text}, {"Month_Start", type date}, {"Week_No", Int64.Type}, {"Weekday", type text}, {"Weekday_No", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

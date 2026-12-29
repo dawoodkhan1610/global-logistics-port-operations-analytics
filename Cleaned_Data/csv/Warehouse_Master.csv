@@ -1,0 +1,51 @@
+Warehouse_ID,Warehouse_Name,Warehouse_Location,Storage_Capacity,Warehouse_Type,City,Country
+WH1001,Mumbai Central Distribution Center,"Mumbai, India",52000,Distribution Center,Mumbai,India
+WH1002,Nhava Sheva Logistics Hub,"Navi Mumbai, India",47000,Container Freight Station (CFS),Navi Mumbai,India
+WH1003,Chennai Export Warehouse,"Chennai, India",38000,Distribution Center,Chennai,India
+WH1004,Kolkata Inland Warehouse,"Kolkata, India",30000,Bonded Warehouse,Kolkata,India
+WH1005,Visakhapatnam Cargo Hub,"Visakhapatnam, India",34000,Container Freight Station (CFS),Visakhapatnam,India
+WH1006,Singapore Logistics Hub,Singapore,65000,Distribution Center,Singapore,Singapore
+WH1007,Jurong Fulfillment Center,Singapore,42000,Fulfillment Center,Singapore,Singapore
+WH1008,Shanghai Freight Center,"Shanghai, China",70000,Distribution Center,Shanghai,China
+WH1009,Ningbo Logistics Park,"Ningbo, China",48000,Container Freight Station (CFS),Ningbo,China
+WH1010,Shenzhen Export Hub,"Shenzhen, China",46000,Fulfillment Center,Shenzhen,China
+WH1011,Qingdao Cargo Center,"Qingdao, China",39000,Bonded Warehouse,Qingdao,China
+WH1012,Busan Logistics Hub,"Busan, South Korea",44000,Distribution Center,Busan,South Korea
+WH1013,Incheon Distribution Center,"Incheon, South Korea",36000,Fulfillment Center,Incheon,South Korea
+WH1014,Yokohama Cargo Warehouse,"Yokohama, Japan",41000,Distribution Center,Yokohama,Japan
+WH1015,Tokyo East Logistics Hub,"Tokyo, Japan",43000,Fulfillment Center,Tokyo,Japan
+WH1016,Kaohsiung Export Warehouse,"Kaohsiung, Taiwan",35000,Container Freight Station (CFS),Kaohsiung,Taiwan
+WH1017,Hong Kong Cargo Center,Hong Kong,40000,Bonded Warehouse,Hong Kong,Hong Kong
+WH1018,Laem Chabang Logistics Hub,"Chonburi, Thailand",37000,Distribution Center,Chonburi,Thailand
+WH1019,Port Klang Warehouse,"Port Klang, Malaysia",39000,Distribution Center,Port Klang,Malaysia
+WH1020,Tanjung Pelepas Logistics Hub,"Johor, Malaysia",45000,Container Freight Station (CFS),Johor,Malaysia
+WH1021,Jakarta Distribution Center,"Jakarta, Indonesia",41000,Distribution Center,Jakarta,Indonesia
+WH1022,Ho Chi Minh Logistics Hub,"Ho Chi Minh City, Vietnam",33000,Fulfillment Center,Ho Chi Minh City,Vietnam
+WH1023,Manila Cargo Warehouse,"Manila, Philippines",32000,Distribution Center,Manila,Philippines
+WH1024,Dubai Inland Warehouse,"Dubai, UAE",68000,Bonded Warehouse,Dubai,UAE
+WH1025,Jebel Ali Logistics Hub,"Dubai, UAE",72000,Distribution Center,Dubai,UAE
+WH1026,Dammam Cargo Center,"Dammam, Saudi Arabia",36000,Distribution Center,Dammam,Saudi Arabia
+WH1027,Doha Logistics Center,"Doha, Qatar",28000,Fulfillment Center,Doha,Qatar
+WH1028,Rotterdam Freight Terminal,"Rotterdam, Netherlands",76000,Distribution Center,Rotterdam,Netherlands
+WH1029,Amsterdam Logistics Hub,"Amsterdam, Netherlands",43000,Fulfillment Center,Amsterdam,Netherlands
+WH1030,Antwerp Cargo Center,"Antwerp, Belgium",52000,Distribution Center,Antwerp,Belgium
+WH1031,Hamburg Cargo Hub,"Hamburg, Germany",61000,Distribution Center,Hamburg,Germany
+WH1032,Bremerhaven Logistics Center,"Bremerhaven, Germany",37000,Container Freight Station (CFS),Bremerhaven,Germany
+WH1033,Le Havre Distribution Center,"Le Havre, France",35000,Distribution Center,Le Havre,France
+WH1034,Felixstowe Logistics Hub,"Felixstowe, UK",40000,Distribution Center,Felixstowe,UK
+WH1035,Valencia Cargo Warehouse,"Valencia, Spain",39000,Distribution Center,Valencia,Spain
+WH1036,Genoa Inland Warehouse,"Genoa, Italy",34000,Bonded Warehouse,Genoa,Italy
+WH1037,Piraeus Logistics Hub,"Piraeus, Greece",36000,Distribution Center,Piraeus,Greece
+WH1038,New York Distribution Center,"New York, USA",62000,Distribution Center,New York,USA
+WH1039,Los Angeles Distribution Center,"Los Angeles, USA",70000,Fulfillment Center,Los Angeles,USA
+WH1040,Savannah Logistics Hub,"Savannah, USA",48000,Distribution Center,Savannah,USA
+WH1041,Houston Cargo Warehouse,"Houston, USA",45000,Bonded Warehouse,Houston,USA
+WH1042,Vancouver Logistics Center,"Vancouver, Canada",42000,Distribution Center,Vancouver,Canada
+WH1043,Santos Export Warehouse,"Santos, Brazil",46000,Distribution Center,Santos,Brazil
+WH1044,Buenos Aires Logistics Hub,"Buenos Aires, Argentina",33000,Distribution Center,Buenos Aires,Argentina
+WH1045,Colon Free Zone Warehouse,"Colón, Panama",50000,Bonded Warehouse,Colón,Panama
+WH1046,Durban Cargo Center,"Durban, South Africa",41000,Distribution Center,Durban,South Africa
+WH1047,Mombasa Logistics Hub,"Mombasa, Kenya",30000,Container Freight Station (CFS),Mombasa,Kenya
+WH1048,Sydney Distribution Center,"Sydney, Australia",47000,Distribution Center,Sydney,Australia
+WH1049,Melbourne Logistics Hub,"Melbourne, Australia",44000,Fulfillment Center,Melbourne,Australia
+WH1050,Auckland Cargo Warehouse,"Auckland, New Zealand",29000,Distribution Center,Auckland,New Zealand

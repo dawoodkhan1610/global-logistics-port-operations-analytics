@@ -1,0 +1,75 @@
+table Container
+	lineageTag: 2ddac3a0-e533-5f3b-a04a-098f82e1ec35
+
+	column Container_ID
+		dataType: string
+		lineageTag: 39998031-3317-5d62-a8b6-3bd191b7b783
+		summarizeBy: none
+		sourceColumn: Container_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Container_Number
+		dataType: string
+		lineageTag: a78b3153-b796-5b63-9610-5a27bf12a321
+		summarizeBy: none
+		sourceColumn: Container_Number
+
+		annotation SummarizationSetBy = Automatic
+
+	column Container_Type
+		dataType: string
+		lineageTag: fd073bcf-d134-5abd-8607-868f8f63ab33
+		summarizeBy: none
+		sourceColumn: Container_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Capacity
+		dataType: int64
+		formatString: 0
+		lineageTag: 861a7764-5933-5a34-87b9-cadd5026be5e
+		summarizeBy: none
+		sourceColumn: Capacity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Container_Status
+		dataType: string
+		lineageTag: e9360088-bef2-5df9-ac56-58b7fdcfd4a7
+		summarizeBy: none
+		sourceColumn: Container_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Container_Size
+		dataType: string
+		lineageTag: 792b469e-8f94-5ec9-8162-889428d95db9
+		summarizeBy: none
+		sourceColumn: Container_Size
+
+		annotation SummarizationSetBy = Automatic
+
+	column Is_In_Use
+		dataType: int64
+		formatString: 0
+		lineageTag: 912c53f2-b984-5f2f-bb23-9526d9e6400d
+		summarizeBy: none
+		sourceColumn: Is_In_Use
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Container = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Container_Master.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"Container_ID", "Container_Number", "Container_Type", "Capacity", "Container_Status", "Container_Size", "Is_In_Use"}),
+				    Nulls = Table.TransformColumns(Kept, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"Container_ID", type text}, {"Container_Number", type text}, {"Container_Type", type text}, {"Capacity", Int64.Type}, {"Container_Status", type text}, {"Container_Size", type text}, {"Is_In_Use", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

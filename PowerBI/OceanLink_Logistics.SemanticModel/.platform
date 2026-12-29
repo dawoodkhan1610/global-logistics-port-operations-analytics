@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "OceanLink_Logistics"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ebf46f42-e838-4264-b819-d287eff6b6f0"
+  }
+}

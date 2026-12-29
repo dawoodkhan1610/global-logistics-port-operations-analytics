@@ -1,0 +1,242 @@
+table _Measures
+	lineageTag: 4e99b02c-f581-53d5-b9c5-bbb969a08c5b
+
+	/// Unique shipments
+	measure 'Total Shipments' = COUNTROWS(Shipments)
+		formatString: #,0
+		displayFolder: 1 Shipment
+		lineageTag: fb947bf5-c4df-545e-9413-588e286020af
+
+	/// Delivered or Delayed shipments that have an actual delivery date
+	measure 'Completed Deliveries' = CALCULATE(COUNTROWS(Shipments), Shipments[Is_Completed_Delivery] = 1)
+		formatString: #,0
+		displayFolder: 1 Shipment
+		lineageTag: 8a8b9d01-510a-5eec-8850-8a3ca9f37a62
+
+	/// Actual <= Expected
+	measure 'On-Time Deliveries' = CALCULATE(COUNTROWS(Shipments), Shipments[Is_On_Time] = 1)
+		formatString: #,0
+		displayFolder: 1 Shipment
+		lineageTag: d2e0ccbf-52bd-5374-994b-c2b29a1250f1
+
+	/// Actual > Expected
+	measure 'Late Deliveries' = [Completed Deliveries] - [On-Time Deliveries]
+		formatString: #,0
+		displayFolder: 1 Shipment
+		lineageTag: 6a199dad-32b9-518b-a681-d4b48ecc405f
+
+	/// On-time deliveries / completed deliveries
+	measure 'On-Time Delivery %' = DIVIDE([On-Time Deliveries], [Completed Deliveries])
+		formatString: 0.0%
+		displayFolder: 1 Shipment
+		lineageTag: f18c5823-7ca7-5805-8f6e-23ab383df09d
+
+	/// Late deliveries / completed deliveries
+	measure 'Shipment Delay %' = DIVIDE([Late Deliveries], [Completed Deliveries])
+		formatString: 0.0%
+		displayFolder: 1 Shipment
+		lineageTag: d85fe9d4-ae3a-51df-83ed-e54582c083a2
+
+	/// Actual delivery date - shipment date
+	measure 'Avg Transit Days' = AVERAGE(Shipments[Transit_Days])
+		formatString: #,0.0
+		displayFolder: 1 Shipment
+		lineageTag: a0071e4e-3c5f-5fc3-95da-b1ae225c2b1d
+
+	/// Expected delivery date - shipment date
+	measure 'Avg Planned Transit Days' = AVERAGE(Shipments[Planned_Transit_Days])
+		formatString: #,0.0
+		displayFolder: 1 Shipment
+		lineageTag: dfb87a39-6a7d-5fd8-9179-e53472e618db
+
+	/// Average days late, late deliveries only
+	measure 'Avg Delay Days (Late)' = CALCULATE(AVERAGE(Shipments[Delay_Days]), Shipments[Delay_Days] > 0)
+		formatString: #,0.0
+		displayFolder: 1 Shipment
+		lineageTag: 8726a3c6-4f86-5c19-b470-e78643f82d66
+
+	/// Delivered + Delayed + Cancelled
+	measure 'Closed Shipments' = CALCULATE(COUNTROWS(Shipments), Shipments[Shipment_Status] IN {"Delivered", "Delayed", "Cancelled"})
+		formatString: #,0
+		displayFolder: 1 Shipment
+		lineageTag: b11592a8-c6f5-5d6a-8e02-251dbfdb0528
+
+	/// Completed deliveries / closed shipments
+	measure 'Delivery Success Rate' = DIVIDE([Completed Deliveries], [Closed Shipments])
+		formatString: 0.0%
+		displayFolder: 1 Shipment
+		lineageTag: 1f6a9c7f-c3d4-5500-a9a4-cdbb62bd1218
+
+	measure 'Cancelled Shipments' = CALCULATE(COUNTROWS(Shipments), Shipments[Shipment_Status] = "Cancelled")
+		formatString: #,0
+		displayFolder: 1 Shipment
+		lineageTag: 72bdd2bd-143b-546b-b171-8f1978653de3
+
+	measure 'Open Shipments' = CALCULATE(COUNTROWS(Shipments), Shipments[Shipment_Status] IN {"Booked", "In Transit"})
+		formatString: #,0
+		displayFolder: 1 Shipment
+		lineageTag: b0bbf603-0231-5f63-9a79-443aef481519
+
+	/// Same period last year
+	measure 'Shipments LY' = CALCULATE([Total Shipments], SAMEPERIODLASTYEAR('Calendar'[Date]))
+		formatString: #,0
+		displayFolder: 1 Shipment
+		lineageTag: fc4cf1e4-ecad-5617-906d-af8a79616ca5
+
+	measure 'Shipments YoY %' = DIVIDE([Total Shipments] - [Shipments LY], [Shipments LY])
+		formatString: 0.0%
+		displayFolder: 1 Shipment
+		lineageTag: f6b56967-ddae-5499-9511-029678853228
+
+	/// Shipment weight in tonnes
+	measure 'Total Weight (t)' = DIVIDE(SUM(Shipments[Shipment_Weight]), 1000)
+		formatString: #,0
+		displayFolder: 1 Shipment
+		lineageTag: 160219fd-51b5-5163-806a-dd251489dc89
+
+	/// On-time delivery % in carrier context
+	measure 'Carrier SLA Compliance %' = [On-Time Delivery %]
+		formatString: 0.0%
+		displayFolder: 2 Carrier
+		lineageTag: 07ec9f0d-1659-5868-93c8-e7704bfd0610
+
+	/// Carriers with shipments
+	measure 'Active Carriers' = DISTINCTCOUNT(Shipments[Carrier_ID])
+		formatString: #,0
+		displayFolder: 2 Carrier
+		lineageTag: 6cdc7d80-2aeb-5f25-9c76-60fb6d821067
+
+	/// Voyages arriving at the port
+	measure 'Vessel Calls' = COUNTROWS(Voyages)
+		formatString: #,0
+		displayFolder: 3 Port
+		lineageTag: a8b23f07-c1f3-5165-bd10-64d29ab4547a
+
+	measure 'Delayed Vessel Calls' = CALCULATE(COUNTROWS(Voyages), Voyages[Is_Delayed] = 1)
+		formatString: #,0
+		displayFolder: 3 Port
+		lineageTag: 3b381570-04e0-52b4-a0dc-f11d24d62690
+
+	/// Delayed vessel calls / all vessel calls
+	measure 'Port Congestion Rate' = DIVIDE(COALESCE([Delayed Vessel Calls], 0), [Vessel Calls])
+		formatString: 0.0%
+		displayFolder: 3 Port
+		lineageTag: 484b8cc2-9db7-5336-be02-04fdb1ae7c1c
+
+	/// Arrival - departure
+	measure 'Avg Voyage Days' = AVERAGE(Voyages[Transit_Days])
+		formatString: #,0.0
+		displayFolder: 3 Port
+		lineageTag: f8adb191-b898-51ec-8601-f65c50cf7a95
+
+	measure 'Ports Served' = DISTINCTCOUNT(Voyages[Destination_Port_ID])
+		formatString: #,0
+		displayFolder: 3 Port
+		lineageTag: f5ff9968-cf35-5be7-8a5b-bece01f44eb0
+
+	/// Clearance date - shipment date
+	measure 'Avg Customs Clearance Days' = AVERAGE(Customs[Clearance_Days])
+		formatString: #,0.0
+		displayFolder: 4 Customs
+		lineageTag: 14e7d295-8ce6-523e-bcb7-5ad6406cf80e
+
+	measure 'Customs Held/Rejected %' = DIVIDE(CALCULATE(COUNTROWS(Customs), Customs[Clearance_Status] IN {"Held", "Rejected"}), COUNTROWS(Customs))
+		formatString: 0.0%
+		displayFolder: 4 Customs
+		lineageTag: c8d5c82c-4dbb-5002-9b09-d03c59328520
+
+	measure 'Pending Clearances' = CALCULATE(COUNTROWS(Customs), Customs[Clearance_Status] = "Pending")
+		formatString: #,0
+		displayFolder: 4 Customs
+		lineageTag: 5e9b4d04-2057-5f1b-8b4e-3989fcd36610
+
+	measure 'Total Containers' = COUNTROWS(Container)
+		formatString: #,0
+		displayFolder: 5 Container & Warehouse
+		lineageTag: 9d58db6b-b717-5c71-b1f9-2db96e074dee
+
+	/// Loaded or In Transit
+	measure 'Containers In Use' = CALCULATE(COUNTROWS(Container), Container[Is_In_Use] = 1)
+		formatString: #,0
+		displayFolder: 5 Container & Warehouse
+		lineageTag: f02a1485-b74e-56ba-aed3-dfeee62b225a
+
+	/// Containers in use / all containers
+	measure 'Container Utilization %' = DIVIDE(COALESCE([Containers In Use], 0), [Total Containers])
+		formatString: 0.0%
+		displayFolder: 5 Container & Warehouse
+		lineageTag: 23dbfc8a-8e49-5f3b-84a8-f1c79cef39e1
+
+	measure Warehouses = COUNTROWS(Warehouse)
+		formatString: #,0
+		displayFolder: 5 Container & Warehouse
+		lineageTag: 84a77ab5-86df-538e-9e71-857f28afebf9
+
+	measure 'Total Storage Capacity' = SUM(Warehouse[Storage_Capacity])
+		formatString: #,0
+		displayFolder: 5 Container & Warehouse
+		lineageTag: 962111a4-ad01-50fe-aa58-b7533d900d85
+
+	measure 'Avg Storage Capacity' = AVERAGE(Warehouse[Storage_Capacity])
+		formatString: #,0
+		displayFolder: 5 Container & Warehouse
+		lineageTag: eb034b20-10d3-5a08-9128-123e823d8ce4
+
+	measure 'Total Logistics Cost' = SUM(Cost[Total_Logistics_Cost])
+		formatString: #,0
+		displayFolder: 6 Cost
+		lineageTag: b084d4a6-bde0-5ee8-ab62-4f63a71680a3
+
+	measure 'Transportation Cost' = SUM(Cost[Transportation_Cost])
+		formatString: #,0
+		displayFolder: 6 Cost
+		lineageTag: e456f112-749f-55fc-a5ba-0c3915d37301
+
+	measure 'Warehouse Cost' = SUM(Cost[Warehouse_Cost])
+		formatString: #,0
+		displayFolder: 6 Cost
+		lineageTag: ced925df-ca5b-5fe3-8357-10dee466d065
+
+	measure 'Customs Cost' = SUM(Cost[Customs_Cost])
+		formatString: #,0
+		displayFolder: 6 Cost
+		lineageTag: bd60c30f-e7ac-5b54-a9cc-a1e8881c1767
+
+	measure 'Transport Cost per Shipment' = DIVIDE([Transportation Cost], [Total Shipments])
+		formatString: #,0
+		displayFolder: 6 Cost
+		lineageTag: 5dfb85b5-501a-529e-a8bc-bde1c6a84888
+
+	measure 'Avg Cost per Shipment' = DIVIDE([Total Logistics Cost], [Total Shipments])
+		formatString: #,0
+		displayFolder: 6 Cost
+		lineageTag: f236e3c4-be9b-506b-b99c-6c1835b3e5c4
+
+	measure 'Customs Cost Share %' = DIVIDE([Customs Cost], [Total Logistics Cost])
+		formatString: 0.0%
+		displayFolder: 6 Cost
+		lineageTag: aee64e50-577e-55af-ad23-84cd3967bf89
+
+	measure 'Cost per kg' = DIVIDE([Total Logistics Cost], SUM(Shipments[Shipment_Weight]))
+		formatString: #,0.00
+		displayFolder: 6 Cost
+		lineageTag: 54ef71a7-cad1-5dac-9ded-abca7251c554
+
+	column Dummy
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 775ba7d8-5b20-5658-9a99-e9d0f9bc16cb
+		summarizeBy: none
+		sourceColumn: Dummy
+
+	partition _Measures = m
+		mode: import
+		source =
+				let
+				    Source = #table(type table [Dummy = Int64.Type], {{1}})
+				in
+				    Source
+
+	annotation PBI_ResultType = Table
+

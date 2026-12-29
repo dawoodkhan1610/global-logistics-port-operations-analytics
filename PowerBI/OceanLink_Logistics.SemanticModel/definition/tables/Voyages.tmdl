@@ -1,0 +1,121 @@
+table Voyages
+	lineageTag: 87f298e8-3d32-5b10-9cef-16dfeb0b4bd1
+
+	column Voyage_ID
+		dataType: string
+		lineageTag: 13a6f556-b2ab-58e6-8e15-080b7fbd677d
+		summarizeBy: none
+		sourceColumn: Voyage_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vessel_ID
+		dataType: string
+		lineageTag: 0d54bda6-0760-5245-8f67-11444aafe999
+		summarizeBy: none
+		sourceColumn: Vessel_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Vessel_Name
+		dataType: string
+		lineageTag: 45a7ac33-4e60-55d2-9491-79fe4b779dcc
+		summarizeBy: none
+		sourceColumn: Vessel_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Carrier_ID
+		dataType: string
+		lineageTag: 92dbbb81-581d-55b4-8d6b-1c17978a7996
+		summarizeBy: none
+		sourceColumn: Carrier_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Origin_Port_ID
+		dataType: string
+		lineageTag: db26f9e4-ede5-53fe-a28a-3e9c3b9adb56
+		summarizeBy: none
+		sourceColumn: Origin_Port_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Destination_Port_ID
+		dataType: string
+		lineageTag: 36e435eb-7a75-5517-bc9a-2ec5cb8904dc
+		summarizeBy: none
+		sourceColumn: Destination_Port_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Departure_Date
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 83f248e3-66b8-5763-b1c3-58c5600b5d54
+		summarizeBy: none
+		sourceColumn: Departure_Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Arrival_Date
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: 7bfae825-4783-53c2-892d-5da9ec988fd0
+		summarizeBy: none
+		sourceColumn: Arrival_Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Vessel_Status
+		dataType: string
+		lineageTag: ce0fdcba-8c98-5163-8215-a83b44ca208b
+		summarizeBy: none
+		sourceColumn: Vessel_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Transit_Days
+		dataType: int64
+		formatString: 0
+		lineageTag: 75887344-828a-5da3-ac47-2141304a8e79
+		summarizeBy: none
+		sourceColumn: Transit_Days
+
+		annotation SummarizationSetBy = Automatic
+
+	column Is_Delayed
+		dataType: int64
+		formatString: 0
+		lineageTag: 5afc63a8-e97f-5a7e-80cb-543072d8351c
+		summarizeBy: none
+		sourceColumn: Is_Delayed
+
+		annotation SummarizationSetBy = Automatic
+
+	column Route
+		dataType: string
+		lineageTag: 632e8f80-9ae1-50f8-89f0-807504957618
+		summarizeBy: none
+		sourceColumn: Route
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Voyages = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Vessel_Schedule.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"Voyage_ID", "Vessel_ID", "Vessel_Name", "Carrier_ID", "Origin_Port_ID", "Destination_Port_ID", "Departure_Date", "Arrival_Date", "Vessel_Status", "Transit_Days", "Is_Delayed", "Route"}),
+				    Nulls = Table.TransformColumns(Kept, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"Voyage_ID", type text}, {"Vessel_ID", type text}, {"Vessel_Name", type text}, {"Carrier_ID", type text}, {"Origin_Port_ID", type text}, {"Destination_Port_ID", type text}, {"Departure_Date", type date}, {"Arrival_Date", type date}, {"Vessel_Status", type text}, {"Transit_Days", Int64.Type}, {"Is_Delayed", Int64.Type}, {"Route", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

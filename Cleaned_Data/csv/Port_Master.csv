@@ -1,0 +1,60 @@
+Port_ID,Port_Name,Country,Port_Type,Port_Status,Port_Source,Region
+SGSIN,Port of Singapore,Singapore,Seaport,Active,Source master,Southeast Asia
+CNSHA,Port of Shanghai,China,Seaport,Active,Source master,East Asia
+CNNGB,Port of Ningbo-Zhoushan,China,Seaport,Active,Source master,East Asia
+CNSZX,Port of Shenzhen,China,Seaport,Active,Source master,East Asia
+CNGZU,Port of Guangzhou,China,Seaport,Active,Source master,East Asia
+KRPUS,Port of Busan,South Korea,Seaport,Active,Source master,East Asia
+HKHKG,Port of Hong Kong,Hong Kong SAR,Seaport,Active,Source master,East Asia
+MYPKG,Port Klang,Malaysia,Seaport,Active,Source master,Southeast Asia
+THLCH,Laem Chabang Port,Thailand,Seaport,Active,Source master,Southeast Asia
+VNSGN,Port of Ho Chi Minh City,Vietnam,Seaport,Active,Source master,Southeast Asia
+INNSA,Jawaharlal Nehru Port (Nhava Sheva),India,Seaport,Active,Source master,South Asia
+INMUN,Mundra Port,India,Seaport,Active,Source master,South Asia
+INMAA,Chennai Port,India,Seaport,Active,Source master,South Asia
+INCCU,Syama Prasad Mookerjee Port (Kolkata),India,River Port,Active,Source master,South Asia
+INCOK,Cochin Port,India,Seaport,Active,Source master,South Asia
+INVTZ,Visakhapatnam Port,India,Seaport,Active,Source master,South Asia
+AEAUH,Khalifa Port,United Arab Emirates,Seaport,Active,Source master,Middle East
+AEJEA,Jebel Ali Port,United Arab Emirates,Seaport,Active,Source master,Middle East
+SARUH,King Abdulaziz Port (Dammam),Saudi Arabia,Seaport,Active,Source master,Middle East
+OMSOH,Port of Sohar,Oman,Seaport,Active,Source master,Middle East
+NLRTM,Port of Rotterdam,Netherlands,Seaport,Active,Source master,Europe
+BEANR,Port of Antwerp-Bruges,Belgium,Seaport,Active,Source master,Europe
+DEHAM,Port of Hamburg,Germany,Seaport,Active,Source master,Europe
+FRLEH,Port of Le Havre,France,Seaport,Active,Source master,Europe
+ESALG,Port of Algeciras,Spain,Seaport,Active,Source master,Europe
+ITGOA,Port of Genoa,Italy,Seaport,Active,Source master,Europe
+GRPIR,Port of Piraeus,Greece,Seaport,Active,Source master,Europe
+GBFXT,Port of Felixstowe,United Kingdom,Seaport,Active,Source master,Europe
+USLAX,Port of Los Angeles,United States,Seaport,Active,Source master,North America
+USLGB,Port of Long Beach,United States,Seaport,Active,Source master,North America
+USNYC,Port of New York & New Jersey,United States,Seaport,Active,Source master,North America
+CAVAN,Port of Vancouver,Canada,Seaport,Active,Source master,North America
+MXZLO,Port of Manzanillo,Mexico,Seaport,Active,Source master,North America
+BRSSZ,Port of Santos,Brazil,Seaport,Active,Source master,Latin America
+CLVAP,Port of Valparaíso,Chile,Seaport,Active,Source master,Latin America
+PADOB,Port of Balboa,Panama,Seaport,Active,Source master,Latin America
+ZADUR,Port of Durban,South Africa,Seaport,Active,Source master,Africa
+EGPSD,Port Said,Egypt,Seaport,Active,Source master,Africa
+AUMEL,Port of Melbourne,Australia,Seaport,Active,Source master,Oceania
+NZAKL,Port of Auckland,New Zealand,Seaport,Active,Source master,Oceania
+AUSYD,Port of Sydney (Port Botany),Australia,Seaport,Active,Added (not in source master),Oceania
+CNQDG,Port of Qingdao,China,Seaport,Active,Added (not in source master),East Asia
+CNXMN,Port of Xiamen,China,Seaport,Active,Added (not in source master),East Asia
+COCTG,Port of Cartagena,Colombia,Seaport,Active,Added (not in source master),Latin America
+EGALY,Port of Alexandria,Egypt,Seaport,Active,Added (not in source master),Africa
+ESVLC,Port of Valencia,Spain,Seaport,Active,Added (not in source master),Europe
+IDJKT,Port of Tanjung Priok (Jakarta),Indonesia,Seaport,Active,Added (not in source master),Southeast Asia
+JPTYO,Port of Tokyo,Japan,Seaport,Active,Added (not in source master),East Asia
+JPYOK,Port of Yokohama,Japan,Seaport,Active,Added (not in source master),East Asia
+KRINC,Port of Incheon,South Korea,Seaport,Active,Added (not in source master),East Asia
+MXVER,Port of Veracruz,Mexico,Seaport,Active,Added (not in source master),North America
+MYTPP,Port of Tanjung Pelepas,Malaysia,Seaport,Active,Added (not in source master),Southeast Asia
+PHMNL,Port of Manila,Philippines,Seaport,Active,Added (not in source master),Southeast Asia
+QADOH,Hamad Port (Doha),Qatar,Seaport,Active,Added (not in source master),Middle East
+SADMM,Port of Dammam (SADMM),Saudi Arabia,Seaport,Active,Added (not in source master),Middle East
+TWKHH,Port of Kaohsiung,Taiwan,Seaport,Active,Added (not in source master),East Asia
+USHOU,Port of Houston,United States,Seaport,Active,Added (not in source master),North America
+USSAV,Port of Savannah,United States,Seaport,Active,Added (not in source master),North America
+VNHCM,Port of Ho Chi Minh City (VNHCM),Vietnam,Seaport,Active,Added (not in source master),Southeast Asia

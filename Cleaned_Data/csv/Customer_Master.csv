@@ -1,0 +1,553 @@
+Customer_ID,Customer_Name,Customer_Type,Customer_Location,Contact_Details,Customer_Status,City,Country
+CUST100001,Customer 0001,Exporter,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100002,Customer 0002,Importer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100003,Customer 0003,Distributor,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100004,Customer 0004,Manufacturer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100005,Customer 0005,Exporter,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100006,Customer 0006,Retailer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100007,Customer 0007,Importer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100008,Customer 0008,Exporter,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100009,Customer 0009,E-commerce,"Hyderabad, India",REDACTED,Inactive,Hyderabad,India
+CUST100010,Customer 0010,Importer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100011,Customer 0011,E-commerce,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100012,Customer 0012,E-commerce,"Shenzhen, China",REDACTED,On Hold,Shenzhen,China
+CUST100013,Customer 0013,E-commerce,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100014,Customer 0014,Retailer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100015,Customer 0015,Retailer,"Bengaluru, India",REDACTED,On Hold,Bengaluru,India
+CUST100016,Customer 0016,Manufacturer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100017,Customer 0017,E-commerce,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100018,Customer 0018,Distributor,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100019,Customer 0019,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100020,Customer 0020,Exporter,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100021,Customer 0021,E-commerce,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100022,Customer 0022,Importer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100023,Customer 0023,Importer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100024,Customer 0024,Distributor,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100025,Customer 0025,Manufacturer,"Incheon, South Korea",REDACTED,On Hold,Incheon,South Korea
+CUST100026,Customer 0026,E-commerce,"New York, USA",REDACTED,Active,New York,USA
+CUST100027,Customer 0027,Importer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100028,Customer 0028,E-commerce,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100029,Customer 0029,Retailer,"Mumbai, India",REDACTED,Inactive,Mumbai,India
+CUST100030,Customer 0030,Distributor,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100031,Customer 0031,E-commerce,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100032,Customer 0032,Exporter,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100033,Customer 0033,Importer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100034,Customer 0034,Manufacturer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100035,Customer 0035,Distributor,"New York, USA",REDACTED,Inactive,New York,USA
+CUST100036,Customer 0036,Importer,"New York, USA",REDACTED,Active,New York,USA
+CUST100037,Customer 0037,Manufacturer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100038,Customer 0038,Exporter,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100039,Customer 0039,Retailer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100040,Customer 0040,Exporter,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100041,Customer 0041,Manufacturer,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100042,Customer 0042,Distributor,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100043,Customer 0043,Manufacturer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100044,Customer 0044,Retailer,"New York, USA",REDACTED,Active,New York,USA
+CUST100045,Customer 0045,Exporter,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100046,Customer 0046,Retailer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100047,Customer 0047,Retailer,"New York, USA",REDACTED,Active,New York,USA
+CUST100048,Customer 0048,Exporter,"New York, USA",REDACTED,Active,New York,USA
+CUST100049,Customer 0049,Exporter,"Busan, South Korea",REDACTED,Inactive,Busan,South Korea
+CUST100050,Customer 0050,Distributor,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100051,Customer 0051,E-commerce,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100052,Customer 0052,Distributor,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100053,Customer 0053,E-commerce,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100054,Customer 0054,Distributor,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100055,Customer 0055,E-commerce,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100056,Customer 0056,Retailer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100057,Customer 0057,Importer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100058,Customer 0058,Distributor,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100059,Customer 0059,Distributor,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100060,Customer 0060,Exporter,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100061,Customer 0061,Exporter,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100062,Customer 0062,Exporter,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100063,Customer 0063,E-commerce,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100064,Customer 0064,Retailer,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100065,Customer 0065,Importer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100066,Customer 0066,Exporter,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100067,Customer 0067,E-commerce,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100068,Customer 0068,E-commerce,"Incheon, South Korea",REDACTED,Inactive,Incheon,South Korea
+CUST100069,Customer 0069,Manufacturer,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100070,Customer 0070,Manufacturer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100071,Customer 0071,Exporter,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100072,Customer 0072,Exporter,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100073,Customer 0073,E-commerce,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100074,Customer 0074,Importer,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100075,Customer 0075,Importer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100076,Customer 0076,Exporter,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100077,Customer 0077,E-commerce,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100078,Customer 0078,Manufacturer,"New York, USA",REDACTED,Active,New York,USA
+CUST100079,Customer 0079,Distributor,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100080,Customer 0080,Importer,"New York, USA",REDACTED,Active,New York,USA
+CUST100081,Customer 0081,Importer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100082,Customer 0082,Manufacturer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100083,Customer 0083,Distributor,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100084,Customer 0084,Manufacturer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100085,Customer 0085,Manufacturer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100086,Customer 0086,Manufacturer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100087,Customer 0087,Retailer,"Melbourne, Australia",REDACTED,Inactive,Melbourne,Australia
+CUST100088,Customer 0088,Distributor,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100089,Customer 0089,Distributor,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100090,Customer 0090,Distributor,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100091,Customer 0091,Importer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100092,Customer 0092,E-commerce,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100093,Customer 0093,Distributor,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100094,Customer 0094,Exporter,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100095,Customer 0095,Exporter,"Chennai, India",REDACTED,On Hold,Chennai,India
+CUST100096,Customer 0096,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100097,Customer 0097,Distributor,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100098,Customer 0098,Distributor,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100099,Customer 0099,Manufacturer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100100,Customer 0100,Manufacturer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100101,Customer 0101,Importer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100102,Customer 0102,Retailer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100103,Customer 0103,Retailer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100104,Customer 0104,Manufacturer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100105,Customer 0105,Importer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100106,Customer 0106,Distributor,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100107,Customer 0107,Exporter,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100108,Customer 0108,Distributor,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100109,Customer 0109,Importer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100110,Customer 0110,Distributor,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100111,Customer 0111,Distributor,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100112,Customer 0112,Retailer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100113,Customer 0113,E-commerce,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100114,Customer 0114,Retailer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100115,Customer 0115,Exporter,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100116,Customer 0116,Exporter,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100117,Customer 0117,Distributor,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100118,Customer 0118,Exporter,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100119,Customer 0119,Retailer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100120,Customer 0120,Exporter,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100121,Customer 0121,Exporter,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100122,Customer 0122,Importer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100123,Customer 0123,Importer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100124,Customer 0124,Retailer,"Dubai, UAE",REDACTED,On Hold,Dubai,UAE
+CUST100125,Customer 0125,Importer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100126,Customer 0126,Retailer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100127,Customer 0127,E-commerce,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100128,Customer 0128,Distributor,"Busan, South Korea",REDACTED,Inactive,Busan,South Korea
+CUST100129,Customer 0129,Exporter,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100130,Customer 0130,Manufacturer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100131,Customer 0131,Distributor,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100132,Customer 0132,E-commerce,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100133,Customer 0133,Retailer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100134,Customer 0134,E-commerce,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100135,Customer 0135,Importer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100136,Customer 0136,E-commerce,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100137,Customer 0137,Retailer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100138,Customer 0138,Manufacturer,"New York, USA",REDACTED,Active,New York,USA
+CUST100139,Customer 0139,Manufacturer,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100140,Customer 0140,Exporter,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100141,Customer 0141,Manufacturer,"Shanghai, China",REDACTED,Inactive,Shanghai,China
+CUST100142,Customer 0142,Manufacturer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100143,Customer 0143,Manufacturer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100144,Customer 0144,Exporter,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100145,Customer 0145,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100146,Customer 0146,Retailer,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100147,Customer 0147,Exporter,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100148,Customer 0148,Manufacturer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100149,Customer 0149,Retailer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100150,Customer 0150,E-commerce,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100151,Customer 0151,E-commerce,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100152,Customer 0152,Exporter,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100153,Customer 0153,Importer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100154,Customer 0154,E-commerce,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100155,Customer 0155,Manufacturer,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100156,Customer 0156,Exporter,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100157,Customer 0157,Exporter,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100158,Customer 0158,Distributor,"Singapore, Singapore",REDACTED,Inactive,Singapore,Singapore
+CUST100159,Customer 0159,Manufacturer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100160,Customer 0160,Distributor,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100161,Customer 0161,Retailer,"Hamburg, Germany",REDACTED,Inactive,Hamburg,Germany
+CUST100162,Customer 0162,Exporter,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100163,Customer 0163,E-commerce,"Rotterdam, Netherlands",REDACTED,On Hold,Rotterdam,Netherlands
+CUST100164,Customer 0164,E-commerce,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100165,Customer 0165,Retailer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100166,Customer 0166,Distributor,"New York, USA",REDACTED,Active,New York,USA
+CUST100167,Customer 0167,Manufacturer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100168,Customer 0168,Importer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100169,Customer 0169,Manufacturer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100170,Customer 0170,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100171,Customer 0171,Exporter,"New York, USA",REDACTED,Active,New York,USA
+CUST100172,Customer 0172,Retailer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100173,Customer 0173,Manufacturer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100174,Customer 0174,Retailer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100175,Customer 0175,Distributor,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100176,Customer 0176,Retailer,"Hyderabad, India",REDACTED,On Hold,Hyderabad,India
+CUST100177,Customer 0177,Distributor,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100178,Customer 0178,Exporter,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100179,Customer 0179,Importer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100180,Customer 0180,Distributor,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100181,Customer 0181,Exporter,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100182,Customer 0182,Exporter,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100183,Customer 0183,Exporter,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100184,Customer 0184,Exporter,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100185,Customer 0185,Exporter,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100186,Customer 0186,E-commerce,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100187,Customer 0187,Importer,"Chennai, India",REDACTED,Inactive,Chennai,India
+CUST100188,Customer 0188,Exporter,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100189,Customer 0189,Manufacturer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100190,Customer 0190,Exporter,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100191,Customer 0191,Distributor,"Hyderabad, India",REDACTED,On Hold,Hyderabad,India
+CUST100192,Customer 0192,Exporter,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100193,Customer 0193,Importer,"Bengaluru, India",REDACTED,Inactive,Bengaluru,India
+CUST100194,Customer 0194,Retailer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100195,Customer 0195,Importer,"Delhi, India",REDACTED,Inactive,Delhi,India
+CUST100196,Customer 0196,Distributor,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100197,Customer 0197,Distributor,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100198,Customer 0198,Manufacturer,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100199,Customer 0199,Exporter,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100200,Customer 0200,Manufacturer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100201,Customer 0201,Distributor,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100202,Customer 0202,Manufacturer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100203,Customer 0203,Retailer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100204,Customer 0204,E-commerce,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100205,Customer 0205,Retailer,"Kolkata, India",REDACTED,Inactive,Kolkata,India
+CUST100206,Customer 0206,Retailer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100207,Customer 0207,Importer,"Shanghai, China",REDACTED,Inactive,Shanghai,China
+CUST100208,Customer 0208,Manufacturer,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100209,Customer 0209,E-commerce,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100210,Customer 0210,Manufacturer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100211,Customer 0211,Distributor,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100212,Customer 0212,Manufacturer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100213,Customer 0213,Exporter,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100214,Customer 0214,E-commerce,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100215,Customer 0215,Exporter,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100216,Customer 0216,Exporter,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100217,Customer 0217,Distributor,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100218,Customer 0218,Importer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100219,Customer 0219,Manufacturer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100220,Customer 0220,Importer,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100221,Customer 0221,Importer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100222,Customer 0222,Exporter,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100223,Customer 0223,Exporter,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100224,Customer 0224,Distributor,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100225,Customer 0225,E-commerce,"New York, USA",REDACTED,Active,New York,USA
+CUST100226,Customer 0226,Distributor,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100227,Customer 0227,Retailer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100228,Customer 0228,E-commerce,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100229,Customer 0229,Exporter,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100230,Customer 0230,Exporter,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100231,Customer 0231,Importer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100232,Customer 0232,Exporter,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100233,Customer 0233,Retailer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100234,Customer 0234,Manufacturer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100235,Customer 0235,Manufacturer,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100236,Customer 0236,E-commerce,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100237,Customer 0237,Manufacturer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100238,Customer 0238,Manufacturer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100239,Customer 0239,Importer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100240,Customer 0240,E-commerce,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100241,Customer 0241,Manufacturer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100242,Customer 0242,Importer,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100243,Customer 0243,Distributor,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100244,Customer 0244,Retailer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100245,Customer 0245,Retailer,"Mumbai, India",REDACTED,Inactive,Mumbai,India
+CUST100246,Customer 0246,Manufacturer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100247,Customer 0247,Importer,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100248,Customer 0248,Exporter,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100249,Customer 0249,Manufacturer,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100250,Customer 0250,Distributor,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100251,Customer 0251,Manufacturer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100252,Customer 0252,Importer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100253,Customer 0253,Manufacturer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100254,Customer 0254,Retailer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100255,Customer 0255,Distributor,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100256,Customer 0256,E-commerce,"Sydney, Australia",REDACTED,On Hold,Sydney,Australia
+CUST100257,Customer 0257,Manufacturer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100258,Customer 0258,Retailer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100259,Customer 0259,Distributor,"New York, USA",REDACTED,Active,New York,USA
+CUST100260,Customer 0260,Manufacturer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100261,Customer 0261,Retailer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100262,Customer 0262,Manufacturer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100263,Customer 0263,Exporter,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100264,Customer 0264,Manufacturer,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100265,Customer 0265,Distributor,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100266,Customer 0266,Exporter,"Shanghai, China",REDACTED,On Hold,Shanghai,China
+CUST100267,Customer 0267,Distributor,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100268,Customer 0268,Retailer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100269,Customer 0269,E-commerce,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100270,Customer 0270,Manufacturer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100271,Customer 0271,Importer,"New York, USA",REDACTED,Active,New York,USA
+CUST100272,Customer 0272,Exporter,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100273,Customer 0273,Distributor,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100274,Customer 0274,E-commerce,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100275,Customer 0275,Importer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100276,Customer 0276,Retailer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100277,Customer 0277,E-commerce,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100278,Customer 0278,Exporter,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100279,Customer 0279,Manufacturer,"Los Angeles, USA",REDACTED,Inactive,Los Angeles,USA
+CUST100280,Customer 0280,Exporter,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100281,Customer 0281,E-commerce,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100282,Customer 0282,Importer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100283,Customer 0283,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100284,Customer 0284,Importer,"New York, USA",REDACTED,Active,New York,USA
+CUST100285,Customer 0285,Manufacturer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100286,Customer 0286,Exporter,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100287,Customer 0287,Retailer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100288,Customer 0288,Retailer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100289,Customer 0289,Retailer,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100290,Customer 0290,Manufacturer,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100291,Customer 0291,Retailer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100292,Customer 0292,Exporter,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100293,Customer 0293,Importer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100294,Customer 0294,Exporter,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100295,Customer 0295,Manufacturer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100296,Customer 0296,Manufacturer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100297,Customer 0297,Retailer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100298,Customer 0298,Distributor,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100299,Customer 0299,E-commerce,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100300,Customer 0300,Distributor,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100301,Customer 0301,Retailer,"Sydney, Australia",REDACTED,Inactive,Sydney,Australia
+CUST100302,Customer 0302,Distributor,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100303,Customer 0303,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100304,Customer 0304,Distributor,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100305,Customer 0305,Distributor,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100306,Customer 0306,Retailer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100307,Customer 0307,Importer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100308,Customer 0308,Retailer,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100309,Customer 0309,Importer,"Rotterdam, Netherlands",REDACTED,On Hold,Rotterdam,Netherlands
+CUST100310,Customer 0310,Exporter,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100311,Customer 0311,Exporter,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100312,Customer 0312,Distributor,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100313,Customer 0313,Retailer,"Tokyo, Japan",REDACTED,On Hold,Tokyo,Japan
+CUST100314,Customer 0314,Exporter,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100315,Customer 0315,Exporter,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100316,Customer 0316,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100317,Customer 0317,Distributor,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100318,Customer 0318,E-commerce,"Ningbo, China",REDACTED,Inactive,Ningbo,China
+CUST100319,Customer 0319,Manufacturer,"Rotterdam, Netherlands",REDACTED,Inactive,Rotterdam,Netherlands
+CUST100320,Customer 0320,Retailer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100321,Customer 0321,Retailer,"Delhi, India",REDACTED,Inactive,Delhi,India
+CUST100322,Customer 0322,Distributor,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100323,Customer 0323,Distributor,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100324,Customer 0324,Manufacturer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100325,Customer 0325,Importer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100326,Customer 0326,Exporter,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100327,Customer 0327,Exporter,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100328,Customer 0328,Importer,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100329,Customer 0329,Importer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100330,Customer 0330,Retailer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100331,Customer 0331,Exporter,"Mumbai, India",REDACTED,On Hold,Mumbai,India
+CUST100332,Customer 0332,Importer,"New York, USA",REDACTED,Active,New York,USA
+CUST100333,Customer 0333,Distributor,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100334,Customer 0334,Manufacturer,"New York, USA",REDACTED,Active,New York,USA
+CUST100335,Customer 0335,Manufacturer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100336,Customer 0336,E-commerce,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100337,Customer 0337,Manufacturer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100338,Customer 0338,Manufacturer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100339,Customer 0339,Retailer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100340,Customer 0340,Manufacturer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100341,Customer 0341,Exporter,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100342,Customer 0342,Manufacturer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100343,Customer 0343,E-commerce,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100344,Customer 0344,E-commerce,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100345,Customer 0345,Retailer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100346,Customer 0346,Manufacturer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100347,Customer 0347,Retailer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100348,Customer 0348,Manufacturer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100349,Customer 0349,Importer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100350,Customer 0350,Manufacturer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100351,Customer 0351,Distributor,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100352,Customer 0352,Manufacturer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100353,Customer 0353,E-commerce,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100354,Customer 0354,Manufacturer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100355,Customer 0355,Retailer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100356,Customer 0356,E-commerce,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100357,Customer 0357,Distributor,"Bengaluru, India",REDACTED,Inactive,Bengaluru,India
+CUST100358,Customer 0358,Importer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100359,Customer 0359,Retailer,"New York, USA",REDACTED,Active,New York,USA
+CUST100360,Customer 0360,Manufacturer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100361,Customer 0361,Exporter,"Ningbo, China",REDACTED,Inactive,Ningbo,China
+CUST100362,Customer 0362,Importer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100363,Customer 0363,Distributor,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100364,Customer 0364,E-commerce,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100365,Customer 0365,E-commerce,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100366,Customer 0366,Manufacturer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100367,Customer 0367,Distributor,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100368,Customer 0368,Retailer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100369,Customer 0369,Distributor,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100370,Customer 0370,Distributor,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100371,Customer 0371,Exporter,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100372,Customer 0372,Exporter,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100373,Customer 0373,Importer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100374,Customer 0374,Distributor,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100375,Customer 0375,Exporter,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100376,Customer 0376,Distributor,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100377,Customer 0377,E-commerce,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100378,Customer 0378,E-commerce,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100379,Customer 0379,Distributor,"Kolkata, India",REDACTED,Inactive,Kolkata,India
+CUST100380,Customer 0380,Manufacturer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100381,Customer 0381,Manufacturer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100382,Customer 0382,Distributor,"Hamburg, Germany",REDACTED,Inactive,Hamburg,Germany
+CUST100383,Customer 0383,Manufacturer,"New York, USA",REDACTED,Active,New York,USA
+CUST100384,Customer 0384,Manufacturer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100385,Customer 0385,E-commerce,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100386,Customer 0386,E-commerce,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100387,Customer 0387,Distributor,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100388,Customer 0388,Exporter,"Rotterdam, Netherlands",REDACTED,Inactive,Rotterdam,Netherlands
+CUST100389,Customer 0389,Distributor,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100390,Customer 0390,Distributor,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100391,Customer 0391,Importer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100392,Customer 0392,Importer,"New York, USA",REDACTED,Active,New York,USA
+CUST100393,Customer 0393,Manufacturer,"Tokyo, Japan",REDACTED,Inactive,Tokyo,Japan
+CUST100394,Customer 0394,Importer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100395,Customer 0395,Distributor,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100396,Customer 0396,Importer,"Sydney, Australia",REDACTED,On Hold,Sydney,Australia
+CUST100397,Customer 0397,Manufacturer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100398,Customer 0398,Retailer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100399,Customer 0399,Exporter,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100400,Customer 0400,Distributor,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100401,Customer 0401,E-commerce,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100402,Customer 0402,Manufacturer,"Melbourne, Australia",REDACTED,Inactive,Melbourne,Australia
+CUST100403,Customer 0403,Retailer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100404,Customer 0404,Retailer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100405,Customer 0405,Retailer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100406,Customer 0406,Retailer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100407,Customer 0407,Distributor,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100408,Customer 0408,E-commerce,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100409,Customer 0409,Manufacturer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100410,Customer 0410,Retailer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100411,Customer 0411,Distributor,"Los Angeles, USA",REDACTED,Inactive,Los Angeles,USA
+CUST100412,Customer 0412,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100413,Customer 0413,Manufacturer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100414,Customer 0414,E-commerce,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100415,Customer 0415,Retailer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100416,Customer 0416,Retailer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100417,Customer 0417,E-commerce,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100418,Customer 0418,Exporter,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100419,Customer 0419,Distributor,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100420,Customer 0420,Importer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100421,Customer 0421,Exporter,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100422,Customer 0422,Manufacturer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100423,Customer 0423,Exporter,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100424,Customer 0424,Distributor,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100425,Customer 0425,Exporter,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100426,Customer 0426,Retailer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100427,Customer 0427,Importer,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100428,Customer 0428,Manufacturer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100429,Customer 0429,Retailer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100430,Customer 0430,Distributor,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100431,Customer 0431,Retailer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100432,Customer 0432,Exporter,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100433,Customer 0433,Manufacturer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100434,Customer 0434,Exporter,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100435,Customer 0435,Distributor,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100436,Customer 0436,Importer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100437,Customer 0437,E-commerce,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100438,Customer 0438,Retailer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100439,Customer 0439,Retailer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100440,Customer 0440,Distributor,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100441,Customer 0441,Retailer,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100442,Customer 0442,Retailer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100443,Customer 0443,E-commerce,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100444,Customer 0444,Retailer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100445,Customer 0445,Retailer,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100446,Customer 0446,Manufacturer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100447,Customer 0447,Exporter,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100448,Customer 0448,Manufacturer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100449,Customer 0449,E-commerce,"Hamburg, Germany",REDACTED,Inactive,Hamburg,Germany
+CUST100450,Customer 0450,Exporter,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100451,Customer 0451,Manufacturer,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100452,Customer 0452,Manufacturer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100453,Customer 0453,Retailer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100454,Customer 0454,Exporter,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100455,Customer 0455,Importer,"Kolkata, India",REDACTED,Inactive,Kolkata,India
+CUST100456,Customer 0456,Distributor,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100457,Customer 0457,Exporter,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100458,Customer 0458,Importer,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100459,Customer 0459,Distributor,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100460,Customer 0460,E-commerce,"Busan, South Korea",REDACTED,Inactive,Busan,South Korea
+CUST100461,Customer 0461,E-commerce,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100462,Customer 0462,Retailer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100463,Customer 0463,Manufacturer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100464,Customer 0464,Importer,"New York, USA",REDACTED,Active,New York,USA
+CUST100465,Customer 0465,E-commerce,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100466,Customer 0466,E-commerce,"New York, USA",REDACTED,Active,New York,USA
+CUST100467,Customer 0467,Distributor,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100468,Customer 0468,Retailer,"New York, USA",REDACTED,Active,New York,USA
+CUST100469,Customer 0469,Distributor,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100470,Customer 0470,Manufacturer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100471,Customer 0471,Exporter,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100472,Customer 0472,E-commerce,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100473,Customer 0473,Importer,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100474,Customer 0474,Distributor,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100475,Customer 0475,Importer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100476,Customer 0476,E-commerce,"Yokohama, Japan",REDACTED,Inactive,Yokohama,Japan
+CUST100477,Customer 0477,Exporter,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100478,Customer 0478,Manufacturer,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100479,Customer 0479,E-commerce,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100480,Customer 0480,E-commerce,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100481,Customer 0481,Exporter,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100482,Customer 0482,Distributor,"Busan, South Korea",REDACTED,Inactive,Busan,South Korea
+CUST100483,Customer 0483,Importer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100484,Customer 0484,E-commerce,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100485,Customer 0485,E-commerce,"Los Angeles, USA",REDACTED,Active,Los Angeles,USA
+CUST100486,Customer 0486,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100487,Customer 0487,E-commerce,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100488,Customer 0488,E-commerce,"Houston, USA",REDACTED,Inactive,Houston,USA
+CUST100489,Customer 0489,Retailer,"Dubai, UAE",REDACTED,Active,Dubai,UAE
+CUST100490,Customer 0490,Importer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100491,Customer 0491,Exporter,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100492,Customer 0492,Exporter,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100493,Customer 0493,Exporter,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100494,Customer 0494,Exporter,"Sydney, Australia",REDACTED,On Hold,Sydney,Australia
+CUST100495,Customer 0495,Retailer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100496,Customer 0496,Manufacturer,"Hamburg, Germany",REDACTED,Inactive,Hamburg,Germany
+CUST100497,Customer 0497,Retailer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100498,Customer 0498,Importer,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100499,Customer 0499,Exporter,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100500,Customer 0500,Distributor,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100501,Customer 0501,E-commerce,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100502,Customer 0502,Manufacturer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100503,Customer 0503,Manufacturer,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100504,Customer 0504,Distributor,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100505,Customer 0505,Importer,"Chennai, India",REDACTED,Active,Chennai,India
+CUST100506,Customer 0506,Distributor,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100507,Customer 0507,Retailer,"Hamburg, Germany",REDACTED,Inactive,Hamburg,Germany
+CUST100508,Customer 0508,E-commerce,"New York, USA",REDACTED,Active,New York,USA
+CUST100509,Customer 0509,E-commerce,"Tokyo, Japan",REDACTED,Inactive,Tokyo,Japan
+CUST100510,Customer 0510,Retailer,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100511,Customer 0511,Manufacturer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100512,Customer 0512,Importer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100513,Customer 0513,Retailer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100514,Customer 0514,E-commerce,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100515,Customer 0515,Manufacturer,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100516,Customer 0516,Retailer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100517,Customer 0517,Retailer,"Hyderabad, India",REDACTED,Active,Hyderabad,India
+CUST100518,Customer 0518,Exporter,"Shanghai, China",REDACTED,Active,Shanghai,China
+CUST100519,Customer 0519,Manufacturer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100520,Customer 0520,Retailer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100521,Customer 0521,E-commerce,"Busan, South Korea",REDACTED,Active,Busan,South Korea
+CUST100522,Customer 0522,Manufacturer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100523,Customer 0523,Distributor,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100524,Customer 0524,Exporter,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100525,Customer 0525,Distributor,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100526,Customer 0526,Retailer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100527,Customer 0527,Importer,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100528,Customer 0528,Exporter,"Rotterdam, Netherlands",REDACTED,Active,Rotterdam,Netherlands
+CUST100529,Customer 0529,Exporter,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100530,Customer 0530,Importer,"Bengaluru, India",REDACTED,Active,Bengaluru,India
+CUST100531,Customer 0531,Distributor,"Sydney, Australia",REDACTED,Active,Sydney,Australia
+CUST100532,Customer 0532,Exporter,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100533,Customer 0533,Importer,"Mumbai, India",REDACTED,Active,Mumbai,India
+CUST100534,Customer 0534,Retailer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100535,Customer 0535,Distributor,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100536,Customer 0536,Retailer,"Ningbo, China",REDACTED,Active,Ningbo,China
+CUST100537,Customer 0537,Importer,"Melbourne, Australia",REDACTED,Active,Melbourne,Australia
+CUST100538,Customer 0538,Manufacturer,"Singapore, Singapore",REDACTED,Active,Singapore,Singapore
+CUST100539,Customer 0539,Retailer,"Singapore, Singapore",REDACTED,On Hold,Singapore,Singapore
+CUST100540,Customer 0540,E-commerce,"Shenzhen, China",REDACTED,Inactive,Shenzhen,China
+CUST100541,Customer 0541,Distributor,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea
+CUST100542,Customer 0542,Retailer,"Kolkata, India",REDACTED,Active,Kolkata,India
+CUST100543,Customer 0543,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100544,Customer 0544,Exporter,"Yokohama, Japan",REDACTED,Active,Yokohama,Japan
+CUST100545,Customer 0545,Exporter,"Shenzhen, China",REDACTED,Active,Shenzhen,China
+CUST100546,Customer 0546,Distributor,"Chennai, India",REDACTED,Inactive,Chennai,India
+CUST100547,Customer 0547,Importer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100548,Customer 0548,E-commerce,"Hamburg, Germany",REDACTED,Active,Hamburg,Germany
+CUST100549,Customer 0549,Retailer,"Delhi, India",REDACTED,Active,Delhi,India
+CUST100550,Customer 0550,Manufacturer,"Houston, USA",REDACTED,Active,Houston,USA
+CUST100551,Customer 0551,Exporter,"Tokyo, Japan",REDACTED,Active,Tokyo,Japan
+CUST100552,Customer 0552,Distributor,"Incheon, South Korea",REDACTED,Active,Incheon,South Korea

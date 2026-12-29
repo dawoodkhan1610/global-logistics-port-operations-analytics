@@ -1,0 +1,74 @@
+table Warehouse
+	lineageTag: b33cc0b6-6e7d-5517-9613-5520808cfc05
+
+	column Warehouse_ID
+		dataType: string
+		lineageTag: 3703658c-cf85-52ec-bd79-2043ed769f2e
+		summarizeBy: none
+		sourceColumn: Warehouse_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Warehouse_Name
+		dataType: string
+		lineageTag: e19ffe46-603b-5831-aba5-1460b372f4ad
+		summarizeBy: none
+		sourceColumn: Warehouse_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Warehouse_Location
+		dataType: string
+		lineageTag: a83e0b57-1761-5376-9ab4-1e7f604a6814
+		summarizeBy: none
+		sourceColumn: Warehouse_Location
+
+		annotation SummarizationSetBy = Automatic
+
+	column Storage_Capacity
+		dataType: int64
+		formatString: 0
+		lineageTag: 3e571437-4846-50de-8b3a-c34532d28cc4
+		summarizeBy: none
+		sourceColumn: Storage_Capacity
+
+		annotation SummarizationSetBy = Automatic
+
+	column Warehouse_Type
+		dataType: string
+		lineageTag: b1935600-8797-5a17-9cdd-dae81f4d1729
+		summarizeBy: none
+		sourceColumn: Warehouse_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: 6479d875-f107-581d-b8c0-2b71e36f4be7
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: 0c582ba3-030a-5a86-a763-ac41af2f9416
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Warehouse = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Warehouse_Master.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"Warehouse_ID", "Warehouse_Name", "Warehouse_Location", "Storage_Capacity", "Warehouse_Type", "City", "Country"}),
+				    Nulls = Table.TransformColumns(Kept, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"Warehouse_ID", type text}, {"Warehouse_Name", type text}, {"Warehouse_Location", type text}, {"Storage_Capacity", Int64.Type}, {"Warehouse_Type", type text}, {"City", type text}, {"Country", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

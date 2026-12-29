@@ -1,0 +1,79 @@
+table Customs
+	lineageTag: 829e7e56-0389-587b-89e4-864b2ec661f6
+
+	column Clearance_ID
+		dataType: string
+		lineageTag: 4bdf344b-0d25-5bb2-8c66-4baf4dd62c3f
+		summarizeBy: none
+		sourceColumn: Clearance_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Shipment_ID
+		dataType: string
+		isHidden
+		lineageTag: b7454a06-6191-5616-97bb-2b600895ff22
+		summarizeBy: none
+		sourceColumn: Shipment_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Clearance_Status
+		dataType: string
+		lineageTag: 07a66484-a347-501d-9b46-dc73b51b0c3e
+		summarizeBy: none
+		sourceColumn: Clearance_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Clearance_Date
+		dataType: dateTime
+		formatString: dd-mmm-yyyy
+		lineageTag: e9a1278e-ecc0-5108-8ee0-58df883a23d6
+		summarizeBy: none
+		sourceColumn: Clearance_Date
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Customs_Fee
+		dataType: double
+		formatString: #,0.00
+		lineageTag: cab3275d-b348-56f4-a714-be8259874523
+		summarizeBy: sum
+		sourceColumn: Customs_Fee
+
+		annotation SummarizationSetBy = Automatic
+
+	column DQ_Flag
+		dataType: string
+		lineageTag: add7621c-9da4-5734-809f-aa2f780e95bb
+		summarizeBy: none
+		sourceColumn: DQ_Flag
+
+		annotation SummarizationSetBy = Automatic
+
+	column Clearance_Days
+		dataType: int64
+		formatString: 0
+		lineageTag: 9fcd87c3-541c-5a38-affb-0c2f9ea28332
+		summarizeBy: none
+		sourceColumn: Clearance_Days
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Customs = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Customs_Clearance.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"Clearance_ID", "Shipment_ID", "Clearance_Status", "Clearance_Date", "Customs_Fee", "DQ_Flag", "Clearance_Days"}),
+				    Nulls = Table.TransformColumns(Kept, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"Clearance_ID", type text}, {"Shipment_ID", type text}, {"Clearance_Status", type text}, {"Clearance_Date", type date}, {"Customs_Fee", type number}, {"DQ_Flag", type text}, {"Clearance_Days", Int64.Type}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

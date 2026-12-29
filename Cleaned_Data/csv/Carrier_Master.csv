@@ -1,0 +1,41 @@
+Carrier_ID,Carrier_Name,Carrier_Type,Contact_Details,Service_Status
+CAR1001,Maersk,Ocean Carrier,REDACTED,Limited Service
+CAR1002,MSC,Ocean Carrier,REDACTED,Active
+CAR1003,CMA CGM,Ocean Carrier,REDACTED,Active
+CAR1004,Hapag-Lloyd,Ocean Carrier,REDACTED,Active
+CAR1005,ONE,Ocean Carrier,REDACTED,Active
+CAR1006,Evergreen Marine,Ocean Carrier,REDACTED,Active
+CAR1007,COSCO Shipping,Ocean Carrier,REDACTED,Active
+CAR1008,OOCL,Ocean Carrier,REDACTED,Suspended
+CAR1009,HMM,Ocean Carrier,REDACTED,Active
+CAR1010,Yang Ming,Ocean Carrier,REDACTED,Active
+CAR1011,ZIM,Ocean Carrier,REDACTED,Active
+CAR1012,PIL,Ocean Carrier,REDACTED,Active
+CAR1013,Wan Hai Lines,Ocean Carrier,REDACTED,Active
+CAR1014,SITC,Feeder Carrier,REDACTED,Active
+CAR1015,X-Press Feeders,Feeder Carrier,REDACTED,Active
+CAR1016,Unifeeder,Feeder Carrier,REDACTED,Active
+CAR1017,Seaboard Marine,Feeder Carrier,REDACTED,Active
+CAR1018,Matson,Ocean Carrier,REDACTED,Limited Service
+CAR1019,K Line,Ocean Carrier,REDACTED,Active
+CAR1020,MOL,Ocean Carrier,REDACTED,Active
+CAR1021,NYK Line,Ocean Carrier,REDACTED,Active
+CAR1022,Pacific International Lines,Ocean Carrier,REDACTED,Active
+CAR1023,Swire Shipping,Ocean Carrier,REDACTED,Active
+CAR1024,Hamburg Süd,Ocean Carrier,REDACTED,Active
+CAR1025,Arkas Line,Feeder Carrier,REDACTED,Suspended
+CAR1026,TS Lines,Feeder Carrier,REDACTED,Active
+CAR1027,Emirates Shipping Line,Ocean Carrier,REDACTED,Suspended
+CAR1028,Gold Star Line,Feeder Carrier,REDACTED,Active
+CAR1029,Regional Container Lines,Feeder Carrier,REDACTED,Limited Service
+CAR1030,Namsung Shipping,Feeder Carrier,REDACTED,Active
+CAR1031,DB Schenker,Integrated Logistics Provider,REDACTED,Active
+CAR1032,DHL Global Forwarding,Integrated Logistics Provider,REDACTED,Active
+CAR1033,Kuehne+Nagel,Integrated Logistics Provider,REDACTED,Suspended
+CAR1034,DSV,Integrated Logistics Provider,REDACTED,Active
+CAR1035,CEVA Logistics,Integrated Logistics Provider,REDACTED,Active
+CAR1036,GEODIS,Integrated Logistics Provider,REDACTED,Active
+CAR1037,Expeditors,Integrated Logistics Provider,REDACTED,Active
+CAR1038,Sinokor Merchant Marine,Ocean Carrier,REDACTED,Active
+CAR1039,SM Line,Ocean Carrier,REDACTED,Active
+CAR1040,Iran Shipping Lines,Ocean Carrier,REDACTED,Limited Service

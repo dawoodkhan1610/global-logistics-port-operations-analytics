@@ -1,0 +1,73 @@
+table 'Destination Port'
+	lineageTag: 776dd270-1627-5a7c-96d5-e6cfeb619774
+
+	column Port_ID
+		dataType: string
+		lineageTag: 10f5f71d-4f6b-5745-a0c7-5bf9e4fed413
+		summarizeBy: none
+		sourceColumn: Port_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Port_Name
+		dataType: string
+		lineageTag: c28ca2ea-358f-5548-9a95-b916d83d135a
+		summarizeBy: none
+		sourceColumn: Port_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: dc2d9351-fc1e-5cd2-9642-00439d9b31f7
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	column Port_Type
+		dataType: string
+		lineageTag: 9174c69f-8217-53df-973d-37668515cacc
+		summarizeBy: none
+		sourceColumn: Port_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Port_Status
+		dataType: string
+		lineageTag: 0a9c32a3-4146-589b-9840-4a775fdf4bb8
+		summarizeBy: none
+		sourceColumn: Port_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column Port_Source
+		dataType: string
+		lineageTag: 76b50ae6-5c80-5d7b-a688-3d3d9d84fcb4
+		summarizeBy: none
+		sourceColumn: Port_Source
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region
+		dataType: string
+		lineageTag: f6469676-5ebe-5c16-821b-033c76ab3f59
+		summarizeBy: none
+		sourceColumn: Region
+
+		annotation SummarizationSetBy = Automatic
+
+	partition 'Destination Port' = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Port_Master.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"Port_ID", "Port_Name", "Country", "Port_Type", "Port_Status", "Port_Source", "Region"}),
+				    Nulls = Table.TransformColumns(Kept, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"Port_ID", type text}, {"Port_Name", type text}, {"Country", type text}, {"Port_Type", type text}, {"Port_Status", type text}, {"Port_Source", type text}, {"Region", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

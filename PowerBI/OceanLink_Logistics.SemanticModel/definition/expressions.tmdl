@@ -1,0 +1,5 @@
+expression DataFolder = "C:\path\to\Cleaned_Data\csv\" meta [IsParameterQuery = true, Type = "Text", IsParameterQueryRequired = true]
+	lineageTag: 633c222d-d7a2-5208-8569-034d6b563b7b
+
+	annotation PBI_ResultType = Text
+

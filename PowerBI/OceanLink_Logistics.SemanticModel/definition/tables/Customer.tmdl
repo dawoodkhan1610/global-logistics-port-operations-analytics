@@ -1,0 +1,81 @@
+table Customer
+	lineageTag: fdc786e5-d0cd-52bc-9243-da29fdcada25
+
+	column Customer_ID
+		dataType: string
+		lineageTag: a9f70673-60b8-5dfa-b3b5-9c868b91fda9
+		summarizeBy: none
+		sourceColumn: Customer_ID
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Name
+		dataType: string
+		lineageTag: 27f5d21c-5f22-5b1c-83e9-f9203db42205
+		summarizeBy: none
+		sourceColumn: Customer_Name
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Type
+		dataType: string
+		lineageTag: d061ff0a-cf9c-57c0-9df3-7e0c4b3976a1
+		summarizeBy: none
+		sourceColumn: Customer_Type
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Location
+		dataType: string
+		lineageTag: b34e6e34-8cdd-5832-bb44-5a8f5185a8b9
+		summarizeBy: none
+		sourceColumn: Customer_Location
+
+		annotation SummarizationSetBy = Automatic
+
+	column Contact_Details
+		dataType: string
+		lineageTag: 7860a7aa-6200-569c-8b36-f87faf0bb90b
+		summarizeBy: none
+		sourceColumn: Contact_Details
+
+		annotation SummarizationSetBy = Automatic
+
+	column Customer_Status
+		dataType: string
+		lineageTag: 757152fb-80df-5a3a-a075-e3c0eb737ffb
+		summarizeBy: none
+		sourceColumn: Customer_Status
+
+		annotation SummarizationSetBy = Automatic
+
+	column City
+		dataType: string
+		lineageTag: 9530f464-89b8-5a8e-b720-7212afbd240f
+		summarizeBy: none
+		sourceColumn: City
+
+		annotation SummarizationSetBy = Automatic
+
+	column Country
+		dataType: string
+		lineageTag: cb9dac8e-1900-5847-8fb4-7e47a4f80e30
+		summarizeBy: none
+		sourceColumn: Country
+
+		annotation SummarizationSetBy = Automatic
+
+	partition Customer = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents(DataFolder & "Customer_Master.csv"), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+				    Promoted = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+				    Kept = Table.SelectColumns(Promoted, {"Customer_ID", "Customer_Name", "Customer_Type", "Customer_Location", "Contact_Details", "Customer_Status", "City", "Country"}),
+				    Nulls = Table.TransformColumns(Kept, {}, each if _ = "" then null else _),
+				    Typed = Table.TransformColumnTypes(Nulls, {{"Customer_ID", type text}, {"Customer_Name", type text}, {"Customer_Type", type text}, {"Customer_Location", type text}, {"Contact_Details", type text}, {"Customer_Status", type text}, {"City", type text}, {"Country", type text}}, "en-US")
+				in
+				    Typed
+
+	annotation PBI_ResultType = Table
+

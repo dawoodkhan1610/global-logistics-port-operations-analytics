@@ -1,0 +1,169 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.13.0/schema.json",
+  "name": "6fe192449ae773323cff",
+  "position": {
+    "x": 646,
+    "y": 450,
+    "z": 12000,
+    "height": 254,
+    "width": 618,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Destination Port"
+                    }
+                  },
+                  "Property": "Port_Name"
+                }
+              },
+              "queryRef": "Destination Port.Port_Name",
+              "nativeQueryRef": "Port_Name",
+              "displayName": "Port"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Destination Port"
+                    }
+                  },
+                  "Property": "Country"
+                }
+              },
+              "queryRef": "Destination Port.Country",
+              "nativeQueryRef": "Country",
+              "displayName": "Country"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Vessel Calls"
+                }
+              },
+              "queryRef": "_Measures.Vessel Calls",
+              "nativeQueryRef": "Vessel Calls",
+              "displayName": "Calls"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Delayed Vessel Calls"
+                }
+              },
+              "queryRef": "_Measures.Delayed Vessel Calls",
+              "nativeQueryRef": "Delayed Vessel Calls",
+              "displayName": "Delayed"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Port Congestion Rate"
+                }
+              },
+              "queryRef": "_Measures.Port Congestion Rate",
+              "nativeQueryRef": "Port Congestion Rate",
+              "displayName": "Congestion %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measures"
+                    }
+                  },
+                  "Property": "Avg Customs Clearance Days"
+                }
+              },
+              "queryRef": "_Measures.Avg Customs Clearance Days",
+              "nativeQueryRef": "Avg Customs Clearance Days",
+              "displayName": "Clearance (days)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "_Measures"
+                  }
+                },
+                "Property": "Vessel Calls"
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Port scorecard'"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
